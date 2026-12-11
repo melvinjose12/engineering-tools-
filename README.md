@@ -22,3 +22,10 @@ Pruebas Node.js: sintaxis de los tres JS, ejecución de las 22 calculadoras con 
 
 ## v0.3.1 — actualización de menú
 22 calculadoras originales conservadas. Archivos JS y CSS con nombres versionados; contador generado a partir de los módulos reales y conteo de resultados de búsqueda. Service worker con actualización de navegación en línea y respaldo offline. Subir todos los archivos del ZIP a la raíz; los archivos app.js, calculators.js y style.css antiguos pueden permanecer sin uso. Si se muestra la versión anterior, recargar en línea o limpiar datos del sitio y reinstalar el acceso directo.
+
+## v0.4 — 34 herramientas
+Se mantienen las 22 anteriores. Se añaden seis herramientas de transformadores (dimensionamiento, N−1, reparto por impedancias con igual X/R, eficiencia, proyección, evaluación teórica de taps) y seis de generadores y UPS (dimensionamiento, reparto activo, reserva N−1, dimensionamiento UPS, autonomía y banco de baterías). Cada una usa modelos simplificados y expone hipótesis y límites. No son selección definitiva ni instrucciones de montaje. Para taps, bancos, operación paralela, generadores y UPS, contrastar con manuales y curvas del fabricante. No se han incorporado nuevas tablas normativas.
+
+Favoritos e historial manual: almacenamiento local del navegador, hasta 100 cálculos guardados, con fecha, entradas, resultados resumidos y versión. Al abrir un cálculo se recalcula con la versión actual; no equivale a un informe inmutable. Sin sincronización ni copia de seguridad; borrar datos del sitio puede eliminarlos. Evitar información sensible. Para actualización subir los 9 archivos de la raíz y verificar v0.4 y 34 de 34 herramientas. Archivos JS/CSS versionados y caché nueva. No eliminar archivos antiguos mientras existan clientes con versiones anteriores.
+
+Pruebas v0.4: Node.js, 34 ejemplos, 12 comparaciones numéricas y 3 casos inválidos. Prueba de interfaz aislada en Chromium (390 px, almacenamiento simulado); navegación local HTTP/file bloqueada por políticas del entorno. Pendiente verificación en GitHub Pages, persistencia real en Safari y modo offline en iPhone.
