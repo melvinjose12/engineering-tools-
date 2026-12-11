@@ -19,3 +19,6 @@ Reemplazar los nueve archivos de la raíz del repositorio (no subir el ZIP ni su
 
 ## Validación
 Pruebas Node.js: sintaxis de los tres JS, ejecución de las 22 calculadoras con valores por defecto, comparación de casos numéricos y rechazo de entradas inválidas. Pendiente prueba real de navegador/iPhone, modo offline y validación independiente de ingeniería. No hay historial, sincronización, ni selección de protecciones o conductores automática. Cada herramienta muestra fórmulas y limitaciones; no utilizar resultados como aprobación de seguridad o cumplimiento.
+
+## v0.3.1 — actualización de menú
+22 calculadoras originales conservadas. Archivos JS y CSS con nombres versionados; contador generado a partir de los módulos reales y conteo de resultados de búsqueda. Service worker con actualización de navegación en línea y respaldo offline. Subir todos los archivos del ZIP a la raíz; los archivos app.js, calculators.js y style.css antiguos pueden permanecer sin uso. Si se muestra la versión anterior, recargar en línea o limpiar datos del sitio y reinstalar el acceso directo.
